@@ -1,3 +1,5 @@
+> Imported copy of [run-llama/antigravity-demo](https://github.com/run-llama/antigravity-demo) by run-llama, kept for reference.
+
 # antigravity-llamaindex
 
 A small CLI to set up and run an **Antigravity** agent backed by your own GitHub
